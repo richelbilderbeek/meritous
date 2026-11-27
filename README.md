@@ -1,9 +1,5 @@
 # Meritous
 
-Branch|[![Travis CI logo](pics/TravisCI.png)](https://travis-ci.org)
----|---
-`master`|[![Build Status](https://travis-ci.org/richelbilderbeek/meritous.svg?branch=master)](https://travis-ci.org/richelbilderbeek/meritous)
-
 Meritous is one of my favorite open-source games. 
 It is programmed in C using the SDL. 
 Because the game is open-source, 

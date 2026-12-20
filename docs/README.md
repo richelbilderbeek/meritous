@@ -98,4 +98,3 @@ Circuit (re)charge level | Wuss mode | Normal mode mode
 ## Links
 
  * [Meritous homepage](http://asceai.nfshost.com/meritous/)
- * [Source code](https://github.com/richelbilderbeek/Meritous)

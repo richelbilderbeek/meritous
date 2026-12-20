@@ -1,6 +1,6 @@
 # Meritous
 
-Meritous is one of [the games Richèl Bilderbeek likes to play](https://richelbilderbeek.github.io/games/)
+[Meritous](https://asceai.net/meritous/) is one of [the games Richèl Bilderbeek likes to play](https://richelbilderbeek.github.io/games/)
 and one of my favorite open-source games.
 It is programmed in C using the SDL. 
 Because the game is open-source, 
@@ -94,7 +94,3 @@ Circuit (re)charge level | Wuss mode | Normal mode mode
 22 | 41943920 | 83887840
 23 | 83887000 | 167774000
 24 | 335546240 | 167773120
-
-## Links
-
- * [Meritous homepage](http://asceai.nfshost.com/meritous/)

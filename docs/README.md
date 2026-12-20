@@ -1,5 +1,10 @@
 # Meritous
 
+![The Meritous logo](pics/meritous_logo.jpg)
+
+> The Meritous logo,
+> from [the official Meritous homepage](https://asceai.net/meritous/)
+
 [Meritous](https://asceai.net/meritous/) is one of [the games Richèl Bilderbeek likes to play](https://richelbilderbeek.github.io/games/)
 and one of my favorite open-source games.
 It is programmed in C using the SDL. 

@@ -1,0 +1,45 @@
+/* Mimic the style of the official Meritous page, https://asceai.net/meritous/ */
+
+:root > * {
+  --md-primary-fg-color: #ee4444;
+  --md-accent-fg-color: #4444ee;
+  --md-typeset-a-color: #0000ee;
+}
+
+/* Plain serif body text, as on the official page */
+.md-typeset {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 0.85rem;
+  color: #000000;
+}
+
+/* Page title: red text on a pink bar */
+.md-typeset h1 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  color: #ee4444;
+  background-color: #ffdddd;
+  padding: 0.1em 0.8em;
+  margin-bottom: 0.8em;
+}
+
+/* Section titles: blue text on a lavender bar */
+.md-typeset h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  color: #4444ee;
+  background-color: #ccccff;
+  padding: 0 0.8em;
+}
+
+/* Subsection titles: black bold serif */
+.md-typeset h3 {
+  font-family: "Times New Roman", Times, serif;
+  font-weight: bold;
+  color: #000000;
+}
+
+/* Old-school underlined links */
+.md-typeset a {
+  text-decoration: underline;
+}

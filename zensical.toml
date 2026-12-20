@@ -9,6 +9,11 @@ extra_javascript = [
   "javascripts/goatcounter.js",
 ]
 
+# Mimic the style of the official Meritous page
+extra_css = [
+  "stylesheets/meritous.css",
+]
+
 nav = [
   { "Start" = "README.md"}
 ]
@@ -16,7 +21,7 @@ nav = [
 [project.theme]
 # https://zensical.org/docs/setup/basics/?h=theme#theme-variant
 variant = "classic"
-palette.primary = "orange"
+palette.primary = "red"
 
 favicon = "pics/r_written.svg"
 logo = "pics/r_written.svg"

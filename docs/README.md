@@ -1,6 +1,6 @@
 # Meritous
 
-Meritous is one of [Richèl Bilderbeek's games](https://richelbilderbeek.github.io/games/)
+Meritous is one of [the games Richèl Bilderbeek likes to play](https://richelbilderbeek.github.io/games/)
 and one of my favorite open-source games.
 It is programmed in C using the SDL. 
 Because the game is open-source, 
